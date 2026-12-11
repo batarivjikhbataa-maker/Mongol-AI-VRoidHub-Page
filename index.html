@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mongol AI is an Android AI assistant project exploring interactive 3D anime avatars and VRoid Hub integration.">
+<meta name="theme-color" content="#111827">
+<title>Mongol AI — Service Information</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c30;--text:#edf2ff;--muted:#b6c1d8;--line:#2a3550}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#24234b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(900px,calc(100% - 32px));margin:0 auto;padding:64px 0}.eyebrow{color:#b8aaff;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.5rem,8vw,4.5rem);line-height:1.05;margin:12px 0}h2{font-size:1.25rem;margin:0 0 12px}p{color:var(--muted);margin:0 0 14px}
+.lead{font-size:1.15rem;max-width:700px}.tag{display:inline-block;border:1px solid #5d568c;color:#d9d3ff;border-radius:999px;padding:5px 12px;font-size:.85rem;margin:12px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:32px 0}section,.card{background:rgba(20,28,48,.88);border:1px solid var(--line);border-radius:18px;padding:22px}
+section{margin-top:16px}.muted{font-size:.9rem}.footer{border-top:1px solid var(--line);margin-top:36px;padding-top:20px}ul{color:var(--muted);padding-left:20px;margin:8px 0 0}li{margin:7px 0}
+@media(max-width:560px){main{padding:42px 0}.card,section{padding:18px}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Android application · Service information</div>
+<h1>Mongol AI</h1>
+<p class="lead">An Android AI assistant project exploring interactive 3D anime avatars, voice conversations, and virtual character experiences.</p>
+<span class="tag">Development in progress</span>
+<div class="grid">
+<div class="card"><h2>About the service</h2><p>Mongol AI is being developed as an AI assistant for Android. The project includes a 3D avatar viewer based on Three.js and three-vrm.</p></div>
+<div class="card"><h2>VRoid Hub integration</h2><p>We intend to let users authorize their VRoid Hub accounts, browse eligible avatar models, and select models they are permitted to use in Mongol AI.</p></div>
+<div class="card"><h2>Platform</h2><p>Android. This service page is provided to describe the application and its planned VRoid Hub integration.</p></div>
+</div>
+<section><h2>How model data will be used</h2><ul>
+<li>Users will connect to VRoid Hub through its authorization flow.</li><li>The app will request only the permissions needed for the selected integration.</li>
+<li>Models will be used only when their creator permissions and applicable VRoid Hub terms allow the intended use.</li>
+<li>Mongol AI does not intend to redistribute downloaded model files or make them available to third parties.</li>
+<li>Creator credit and model-specific restrictions will be respected.</li></ul></section>
+<section><h2>Privacy and authorization</h2><p>Account authorization is intended to be handled through VRoid Hub's OAuth flow. Users should be able to revoke access through the relevant account or application settings. This page does not collect login credentials or OAuth tokens.</p><p class="muted">The integration is under development. Actual data handling and permissions will be documented before public release.</p></section>
+<section><h2>Service status</h2><p>Mongol AI is not yet generally released. Features described as planned above should not be interpreted as already available in a public production service.</p></section>
+<div class="footer"><p class="muted">Mongol AI · Android application project</p></div>
+</main></body></html>
